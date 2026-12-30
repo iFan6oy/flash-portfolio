@@ -32,7 +32,7 @@ const experience = [
     role: 'Founder & Engineer',
     org: 'Flash AI Solutions',
     when: '2026 to present',
-    body: 'I design, build, deploy, and run my own software products end to end: Flashpoint, Flash Odds, the Flash Props API, and Chalkline, plus client automation work. That includes the unglamorous parts: billing, monitoring, deployment pipelines, and fixing what breaks in production.',
+    body: 'I build and operate Flashpoint, Flash Odds, Flash Props, Chalkline, and Commander. I handle product design, deployment, billing, and production support, and I build custom automations for clients.',
   },
   {
     role: 'Application Developer',
@@ -58,10 +58,11 @@ const experience = [
         Application Developer & Software Engineer
       </h1>
       <p class="mt-7 max-w-3xl text-lg leading-relaxed text-ink-soft md:text-xl">
-        I build software people actually use: web apps, APIs, automation, AI-powered products, and apps that run across phones, PCs, and TVs. I design it, ship it, and keep it running in production.
+        I build full-stack applications with TypeScript and Python. I run a paid sports data API, coordinate coding agents with a tool I built called Commander, and keep playback in sync across phones, desktops, and TVs.
       </p>
       <div class="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm">
         <a class="rule-link" href="#work">Selected work</a>
+        <a class="text-ink-soft hover:text-ink" href="#skills">Skills</a>
         <a class="text-ink-soft hover:text-ink" href={asset('JaylonMalone_Resume.pdf')}>Resume</a>
         <a class="text-ink-soft hover:text-ink" href="https://github.com/iFan6oy">GitHub</a>
         <a class="text-ink-soft hover:text-ink" href="mailto:jaylon@flashaisolutions.org">Email</a>
@@ -177,6 +178,41 @@ const experience = [
       </div>
     </section>
 
+    <section id="skills" class="scroll-mt-24 border-t hairline">
+      <div class="mx-auto max-w-6xl px-6 py-20 md:py-24">
+        <div class="mb-10 max-w-2xl">
+          <p class="section-kicker">Technical skills</p>
+          <h2 class="mt-3 text-3xl font-semibold text-ink md:text-4xl">Engineering in practice</h2>
+        </div>
+        <dl class="m-0">
+          <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
+            <dt class="font-semibold text-ink">AI orchestration</dt>
+            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">I built Commander in TypeScript to route Claude Code and Codex jobs across computers through the Model Context Protocol (MCP). SQLite transactions keep two workers from claiming the same job.</dd>
+          </div>
+          <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
+            <dt class="font-semibold text-ink">AI evaluation</dt>
+            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">In Chalkline, I check generated exercises against rules, reference data, and a second model. Only rejected questions get rewritten. Regression tests cover 72 settings combinations for the original lesson format in the Next.js app.</dd>
+          </div>
+          <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
+            <dt class="font-semibold text-ink">Cross-platform apps</dt>
+            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">Flashpoint uses a Python backend to sync playback across Electron, React Native with Expo on iOS, and Kotlin with Jetpack Compose on Fire TV. I also built a PS4 client for browsing and playback.</dd>
+          </div>
+          <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
+            <dt class="font-semibold text-ink">API engineering</dt>
+            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">I built the Flash Props REST API with OpenAPI documentation, API keys, usage metering, and Stripe webhooks. A suite of 37 regression tests covers authentication and abuse cases.</dd>
+          </div>
+          <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
+            <dt class="font-semibold text-ink">Production operations</dt>
+            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">I run services on Linux with PM2 and Caddy. I built a read-only MCP server that brings service health, traffic logs, and deployment history together so I can trace failures to recent releases.</dd>
+          </div>
+          <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
+            <dt class="font-semibold text-ink">Workflow automation</dt>
+            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">At Mobile County Public Schools, I combined three travel apps into one approval workflow using Power Apps and Power Automate. I also built Power BI reports using SharePoint and SQL Server.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
     <section id="experience" class="scroll-mt-24 border-t hairline">
       <div class="mx-auto max-w-6xl px-6 py-20 md:py-24">
         <div class="mb-10 max-w-2xl">
@@ -273,7 +309,7 @@ const experience = [
             />
             <div class="space-y-4 leading-relaxed text-ink-soft">
               <p>I'm an application developer based in Mobile, Alabama, with a computer science degree and professional experience building business software that people depended on to do their jobs.</p>
-              <p>Since going independent I've built my own products: a media platform that runs on four kinds of devices, a commercial sports data API, a consumer sports site, and a classroom tool for teachers. I care about the whole lifecycle: understanding the problem, building it, running it in production, and improving it from real use.</p>
+              <p>I built Flashpoint because I wanted to start a show on one screen and pick it up on another. I use it every day, so I get to see firsthand when a slow menu or a missed playback update gets in the way.</p>
             </div>
           </div>
         </div>
