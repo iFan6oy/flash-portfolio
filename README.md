@@ -46,6 +46,10 @@ src/
   styles/global.css       neutral design tokens and shared accessibility rules
 ```
 
+## Open Studio
+
+See [the visual system](DESIGN.md) and [review workflow](docs/design-review.md). The drive is a local Canvas adaptation. The animated insert plays on request. The font ships under its original license in public/studio.
+
 ## December 2026 edition
 
 The homepage, Commander and BLACKLINE use Astro pages. Shared styling, interactive examples and approved PS4 media live in public/studio. The six-second video is the insert only. Never describe it as the full replay. The other project routes use the collection and [slug].astro. Keep console measurements separate from PC captures.

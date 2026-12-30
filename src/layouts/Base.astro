@@ -76,19 +76,17 @@ const personLd = {
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={shareCard} />
-    <meta name="theme-color" content="#0b1111" />
+    <meta name="theme-color" content="#f4f5f3" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
+    
+    
+    
 
     <script type="application/ld+json" set:html={JSON.stringify(personLd)} />
     <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
     <script defer src="/_vercel/insights/script.js"></script>
-  <link rel="stylesheet" href="/work/studio/portfolio.css"><script is:inline defer src="/work/studio/lab.js"></script></head>
+  <link rel="stylesheet" href="/work/studio/portfolio.css"><script is:inline defer src="/work/studio/lab.js"></script><link rel="preload" href="/work/studio/din.woff" as="font" type="font/woff" crossorigin="anonymous">
+</head>
   <body class="min-h-screen antialiased">
     <a href="#main" class="skip-link">Skip to content</a>
     <slot />

@@ -5,9 +5,9 @@ for (const lab of document.querySelectorAll('[data-queue]')) {
     const button = event.target.closest('button');
     if (!button) return;
     const name = button.dataset.worker;
-    if (!name) { owner = ''; out.textContent = 'Queued · Waiting for a worker'; return; }
+    if (!name) { owner = ''; out.textContent = 'Waiting for a worker'; return; }
     if (!owner) { owner = name; out.textContent = name + ' claimed the job. Try the other worker.'; return; }
-    out.textContent = name + ' request skipped. ' + owner + ' owns the job. One run started in this simulation.';
+    out.textContent = name + ' request skipped. ' + owner + ' owns the job. Only one simulated run started.';
   });
 }
 for (const lab of document.querySelectorAll('[data-timing]')) {

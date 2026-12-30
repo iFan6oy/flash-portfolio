@@ -5,64 +5,123 @@ import Footer from "../components/Footer.astro";
 ---
 <Base title="Jaylon Malone | Full-Stack Developer and AI Engineer" description="Explore Jaylon Malone’s AI agent orchestration, commercial APIs and native PS4 development. Watch BLACKLINE and try the interactive engineering demos.">
 <Nav />
-<main class="folio rail" id="main">
-<section class="intro">
-<div><p class="cap">Full-stack developer &amp; AI engineer</p>
-<h1>Jaylon <br><i>Malone</i></h1>
-<p class="bio">I build software that has to work across machines. Sometimes that means coordinating AI agents from my phone. Sometimes it means writing a C++ renderer for my PS4.</p>
-<div class="actions"><a class="solid" href="#work">Explore my work ↓</a><a href="mailto:jaylon@flashaisolutions.org">Email me ↗</a></div></div>
-<figure class="reel"><video controls playsinline preload="none" width="1280" height="720" poster="/work/studio/night.jpg" aria-label="BLACKLINE 01, six-second animated insert with ambient sound and no speech" src="/work/studio/blackline.mp4"></video><figcaption><span>BLACKLINE 01</span> PS4 bumper · 6s animated insert</figcaption><details><summary>Scene description</summary><p>Two passengers drive through a tunnel at night. A phone buzzes, the passenger flips it open and the driver glances across. Tires hiss on wet pavement. No dialogue.</p></details></figure>
+<main class="folio rail home" id="main">
+  <div class="nameplate">
+    <h1>Jaylon Malone</h1>
+    <p>Full-stack developer &amp; AI engineer<br><span>Mobile, Alabama · Open to remote work</span></p>
+  </div>
+  <section id="work" class="feature project" aria-labelledby="fp-heading">
+    <div class="drive" data-road role="group" aria-label="BLACKLINE driving demo">
+  <div class="picture">
+    <video controls playsinline preload="none" width="1280" height="720" poster="/work/studio/night.jpg" aria-label="BLACKLINE 01, six-second animated insert with ambient sound and no speech" src="/work/studio/blackline.mp4"></video>
+    <canvas width="960" height="540" aria-label="A car on a wet highway drives past the skyline and into a tunnel of lights."></canvas>
+    <a class="road-fallback" href="/work/studio/console.jpg"><img src="/work/studio/console.jpg" width="1440" height="540" alt="View six console captures of the road, the phone call and the tunnel"></a>
+  </div>
+  <div class="controls">
+    <button type="button" class="play">Start drive</button>
+    <output aria-live="polite">12 seconds</output>
+    <span class="steer">Steer with the arrow keys or hold</span>
+    <button data-dir="-1" type="button" aria-label="Steer left">←</button>
+    <button data-dir="1" type="button" aria-label="Steer right">→</button>
+  </div>
+  <div class="toggle"><span>BLACKLINE · Browser adaptation</span><button class="switch" type="button">Watch the 6s clip</button></div>
+</div>
+    <div class="note">
+      <h2 id="fp-heading"><a href="/work/flashpoint/">Flashpoint</a></h2>
+      <p>My PS4 media player used to flash the wrong show’s menu between episodes.</p>
+      <p>I replaced it with a road you can steer down. The instant the video starts, the road disappears.</p>
+      <p class="aside">This browser version adapts the steering and camera from my C++ player. The console draws the road in 8–10 ms per frame.</p>
+      <div class="links"><a href="/work/blackline/">How I made BLACKLINE</a><a href="/work/flashpoint/">Inside the PS4 player</a></div>
+    </div>
+  </section>
+  <section class="band feature ai" id="ai">
+    <div>
+      <h2><a href="/work/commander/">Commander</a></h2>
+      <p>My laptop and desktop both run coding agents. When they ask for work at the same time, how do I stop them from taking the same job?</p>
+      <p>I put the decision in a SQLite transaction. The first worker claims the job, the second sees it’s taken, and I can follow the tests from my phone.</p>
+      <a class="more" href="/work/commander/">Read about the TypeScript coordinator</a>
+    </div>
+    <div class="lab panel" data-queue>
+  <p class="cap">Try a job claim · Local simulation</p>
+  <p>Choose a computer, then try to claim the same job from the other one.</p>
+  <div class="actions"><button type="button" data-worker="Desktop">Desktop</button><button type="button" data-worker="Laptop">Laptop</button><button type="button" data-reset>Reset</button></div>
+  <output aria-live="polite">Waiting for a worker</output>
+  <p>Sample job · Run playback regression tests</p>
+</div>
+  </section>
+  <section class="band feature api">
+  <div>
+    <h2><a href="/work/flash-props/">Flash Props</a></h2>
+    <p>I run a paid sports data API. A developer can call it over REST, and an AI assistant can use the same data through 25 MCP tools.</p>
+    <p>Before an assistant asks for a key, it can check what sports and markets the service supports.</p>
+    <a class="more" href="/work/flash-props/">How I handle API access and billing</a>
+  </div>
+  <figure class="sample">
+    <code>GET /contract.json</code>
+    <pre><code>&#123;
+  "apiVersion": "1.5.0",
+  "mcp": &#123;
+    "transport": "streamable-http",
+    "anonymousTools": [
+      "list_sports",
+      "get_market_metadata",
+      "get_capabilities",
+      "get_plan_status"
+    ]
+  &#125;
+&#125;</code></pre>
+    <figcaption>Selected fields from <a href="https://api.flashodds.live/contract.json">the public API contract</a> · December 2026</figcaption>
+  </figure>
 </section>
-<section id="work" class="band"><p class="cap">01 / Selected work</p>
-<div class="feature">
-<a class="screen" href="/work/flashpoint/"><img src="/work/studio/console.jpg" alt="A black car on a rain-slick road in Flashpoint’s PS4 renderer" width="1440" height="540"><span>PS4 / Console capture</span></a>
-<div><p class="cap">C++ · Python · Kotlin · React Native</p><h3>Flashpoint</h3>
-<p>I wanted to put down the Fire TV remote, pick up a PlayStation controller and keep watching. I built the media library, playback sync and native PS4 player. Then I made the loading screen a road you can drive on.</p>
-<a class="more" href="/work/flashpoint/">Inside Flashpoint ↗</a><br><a class="more" href="/work/blackline/">How the bumper works ↗</a></div></div>
-<div class="tally"><div><strong>5</strong>Platforms, including PS4 and Samsung TV</div>
-<div><strong>73 s</strong>Position resumed on PS4 in a Fire TV handoff test</div>
-<div><strong>8–10 ms</strong>Road rendering time per frame in the PS4 test</div></div>
+<section class="band feature district">
+  <div>
+    <h2><a href="/work/mcpss-travel-suite/">School travel</a></h2>
+    <p>At Mobile County Public Schools, I combined three apps into one travel workflow. The same request now carries the estimate, approvals and reimbursement record.</p>
+    <a class="more" href="/work/mcpss-travel-suite/">Read the district case study</a>
+  </div>
+  <ol class="route" aria-label="Simplified travel workflow">
+    <li>Staff submit a travel estimate.</li>
+    <li>Power Automate routes it to the right approvers by cost center.</li>
+    <li>Staff enter expenses against the approved trip.</li>
+    <li>Accounts payable receives the voucher and audit trail.</li>
+  </ol>
 </section>
-<section id="ai" class="band"><p class="cap">02 / Applied AI</p><h2>How I check <i>an agent’s work.</i></h2>
-<div class="duo"><article><p class="cap">Agent orchestration</p><h3>Commander</h3><p>Two machines can ask for the same coding job. Only one should get it. I built a TypeScript coordinator that assigns work, isolates changes in Git and sends progress to my phone.</p><a class="more" href="/work/commander/">Try the job simulator ↗</a></article>
-<article><p class="cap">LLM evaluation</p><h3>Chalkline</h3><p>One bad answer shouldn’t cost a teacher the whole worksheet. I checked generated exercises with code, reference data and a second model, then replaced only the questions that failed.</p><a class="more" href="/work/chalkline/">See the validation process ↗</a></article></div>
+<section class="band directory"><h2>More work</h2>
+    <a class="row" href="/work/chalkline/"><strong>Chalkline</strong><span>How I checked AI-generated answer keys and replaced only the questions that failed.</span></a>
+<a class="row" href="/work/flash-odds/"><strong>Flash Odds</strong><span>A player research site that separates recorded results from model projections.</span></a>
+
+<a class="row" href="/work/session-brain/"><strong>Session Brain</strong><span>Deciding which device owns playback when two screens disagree.</span></a>
+<a class="row" href="/work/media-brain/"><strong>Media Brain</strong><span>Tracing a recommendation back to the listening signals behind it.</span></a>
+<a class="row" href="/work/tv-focus-kit/"><strong>TV Focus Navigation Kit</strong><span>A public Kotlin library for remote navigation and restoring focus.</span></a>
+<details class="list"><summary>Browse ten more projects</summary>
+<a class="row" href="/work/tra/"><strong>TRA</strong><span>Rebuilding a district workflow as multi-tenant software.</span></a>
+<a class="row" href="/work/cutt-it/"><strong>Cutt It</strong><span>Mobile appointment booking and payments for a barbershop.</span></a>
+<a class="row" href="/work/firstapply/"><strong>FirstApply</strong><span>Checking location eligibility and application links before ranking a job.</span></a>
+<a class="row" href="/work/openclaw/"><strong>OpenClaw</strong><span>Requiring evidence when an autonomous agent reports success.</span></a>
+<a class="row" href="/work/term-hunter/"><strong>Term Hunter</strong><span>Handling failure at each step in an LLM pipeline.</span></a>
+<a class="row" href="/work/launcher-man/"><strong>Launcher-Man</strong><span>Tuning input and movement in a Unity platformer.</span></a>
+<a class="row" href="/work/flash-trader/"><strong>Flash Trader</strong><span>Comparing opposing signals before asking a model to weigh in.</span></a>
+<a class="row" href="/work/debate-engine-sdk/"><strong>Debate Engine SDK</strong><span>An archived experiment in routing uncertain cases to an LLM.</span></a>
+<a class="row" href="/work/outreach-stack/"><strong>Outreach tools</strong><span>Connecting contact research with personalized outreach.</span></a>
+<a class="row" href="/work/rebid-radar/"><strong>Rebid Radar</strong><span>Archived procurement research with source-level evidence.</span></a></details>
 </section>
-<section class="band"><p class="cap">03 / Products and systems</p><h2>From data to <i>daily use.</i></h2>
-<a class="row" href="/work/flash-props/"><strong>Flash Props</strong><span>A paid sports data API with Stripe billing, REST and an MCP server for AI assistants.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/flash-odds/"><strong>Flash Odds</strong><span>A player research site that separates recorded results from model projections.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/mcpss-travel-suite/"><strong>School district travel</strong><span>Three reimbursement apps consolidated into one approval workflow.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/session-brain/"><strong>Session Brain</strong><span>Deciding which device owns playback when two screens disagree.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/media-brain/"><strong>Media Brain</strong><span>Tracing a recommendation back to the listening signals behind it.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/tv-focus-kit/"><strong>TV Focus Navigation Kit</strong><span>A public Kotlin library for remote navigation and restoring focus.</span><b aria-hidden="true">↗</b></a>
-<details class="list"><summary>More projects and archived work</summary>
-<a class="row" href="/work/tra/"><strong>TRA</strong><span>Rebuilding a district workflow as multi-tenant software.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/cutt-it/"><strong>Cutt It</strong><span>Mobile appointment booking and payments for a barbershop.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/firstapply/"><strong>FirstApply</strong><span>Checking location eligibility and application links before ranking a job.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/openclaw/"><strong>OpenClaw</strong><span>Requiring evidence when an autonomous agent reports success.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/term-hunter/"><strong>Term Hunter</strong><span>Handling failure at each step in an LLM pipeline.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/launcher-man/"><strong>Launcher-Man</strong><span>Tuning input and movement in a Unity platformer.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/flash-trader/"><strong>Flash Trader</strong><span>Comparing opposing signals before asking a model to weigh in.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/debate-engine-sdk/"><strong>Debate Engine SDK</strong><span>An archived experiment in routing uncertain cases to an LLM.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/outreach-stack/"><strong>Outreach tools</strong><span>Connecting contact research with personalized outreach.</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="/work/rebid-radar/"><strong>Rebid Radar</strong><span>Archived procurement research with source-level evidence.</span><b aria-hidden="true">↗</b></a></details>
-</section>
-<section class="band" id="skills"><p class="cap">04 / Technical skills</p><h2>What I work with</h2>
-<div class="job"><div><small>01</small><h3>AI systems</h3></div><p>TypeScript, Python, Claude Code, Codex, MCP, tool calling, structured outputs, Zod, LLM evaluation and regression testing.</p></div>
-<div class="job"><div><small>02</small><h3>Web and data</h3></div><p>React, Next.js, SvelteKit, Node.js, REST, OpenAPI, SQL Server, PostgreSQL, SQLite, Stripe webhooks and server-sent events.</p></div>
-<div class="job"><div><small>03</small><h3>Native apps and graphics</h3></div><p>C++, PS4 homebrew, GPU profiling, Electron, React Native, Expo, Kotlin, Jetpack Compose, Samsung Tizen, C# and Unity.</p></div>
-<div class="job"><div><small>04</small><h3>Operations and automation</h3></div><p>Linux, Docker, GitHub Actions, Git worktrees, Caddy, PM2, Power Apps, Power Automate, Power BI, SharePoint and UiPath.</p></div></section>
-<section class="band" id="experience"><p class="cap">05 / Experience</p>
-<div class="portrait" id="about"><img loading="lazy" src="/work/studio/portrait.webp" width="450" height="562" alt="Jaylon Malone"><div><h2>Jaylon Malone</h2><p>Mobile, Alabama · B.S. Computer Science, University of South Alabama, 2023</p></div></div>
+<section class="band" id="skills"><h2>Technical skills</h2>
+<div class="job"><div><h3>AI systems</h3></div><p>TypeScript, Python, Claude Code, Codex, MCP, tool calling, structured outputs, Zod, LLM evaluation and regression testing.</p></div>
+<div class="job"><div><h3>Web and data</h3></div><p>React, Next.js, SvelteKit, Node.js, REST, OpenAPI, SQL Server, PostgreSQL, SQLite, Stripe webhooks and server-sent events.</p></div>
+<div class="job"><div><h3>Native apps and graphics</h3></div><p>C++, PS4 homebrew, GPU profiling, Electron, React Native, Expo, Kotlin, Jetpack Compose, Samsung Tizen, C# and Unity.</p></div>
+<div class="job"><div><h3>Operations and automation</h3></div><p>Linux, Docker, GitHub Actions, Git worktrees, Caddy, PM2, Power Apps, Power Automate, Power BI, SharePoint and UiPath.</p></div></section>
+<section class="band" id="experience">
+<div class="portrait" id="about"><img loading="lazy" src="/work/studio/portrait.webp" width="450" height="562" alt="Jaylon Malone"><div><h2>Experience</h2><p>B.S. Computer Science, University of South Alabama, 2023</p></div></div>
 <div class="job"><div><small>2026 – present</small><h3>Flash AI Solutions</h3></div><p>Founder and software engineer. I build and operate commercial APIs and applications, from the first data model to deployment, monitoring and customer support.</p></div>
 <div class="job"><div><small>2026 – present</small><h3>UPS</h3></div><p>Preload supervisor. I coordinate shift assignments, respond to staffing gaps and keep a team moving against a fixed departure schedule.</p></div>
 <div class="job"><div><small>2024 – 2026</small><h3>Mobile County Public Schools</h3></div><p>Application developer. I worked with Finance, HR and school staff on travel approvals, equipment tracking and reporting in a district serving about 50,000 students.</p></div>
 <div class="job"><div><small>2022 – 2023</small><h3>Keesler Federal Credit Union</h3></div><p>Software development intern. I automated internal workflows with UiPath and Power Automate and built SQL reports and Power BI dashboards.</p></div></section>
-<section class="band" id="open-source"><p class="cap">06 / Open source</p><h2>Read the code</h2>
-<a class="row" href="https://github.com/iFan6oy/tv-focus-navigation-kit"><strong>TV navigation</strong><span>Kotlin · D-pad handling and scroll behavior</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="https://github.com/iFan6oy/term-hunter-lite"><strong>Term Hunter Lite</strong><span>LLM pipeline · Error handling at each step</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="https://github.com/iFan6oy/flash-props-mcp"><strong>Flash Props MCP</strong><span>Public connector documentation and tool contracts</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="https://github.com/iFan6oy/cross-device-continuity-playbook"><strong>Playback continuity</strong><span>Architecture notes and cross-device patterns</span><b aria-hidden="true">↗</b></a>
-<a class="row" href="https://github.com/iFan6oy/esports-media-metadata-schema"><strong>Esports metadata</strong><span>Typed schemas and normalization</span><b aria-hidden="true">↗</b></a>
-<div class="actions"><a class="solid" href="https://github.com/iFan6oy">All public repositories ↗</a></div></section></main>
+<section class="band" id="open-source"><h2>Open source</h2>
+<a class="row" href="https://github.com/iFan6oy/tv-focus-navigation-kit"><strong>TV navigation</strong><span>Kotlin · D-pad handling and scroll behavior</span></a>
+<a class="row" href="https://github.com/iFan6oy/term-hunter-lite"><strong>Term Hunter Lite</strong><span>LLM pipeline · Error handling at each step</span></a>
+<a class="row" href="https://github.com/iFan6oy/flash-props-mcp"><strong>Flash Props MCP</strong><span>Public connector documentation and tool contracts</span></a>
+<a class="row" href="https://github.com/iFan6oy/cross-device-continuity-playbook"><strong>Playback continuity</strong><span>Architecture notes and cross-device patterns</span></a>
+<a class="row" href="https://github.com/iFan6oy/esports-media-metadata-schema"><strong>Esports metadata</strong><span>Typed schemas and normalization</span></a>
+<div class="actions"><a class="solid" href="https://github.com/iFan6oy">All public repositories</a></div></section></main><script is:inline defer src="/work/studio/road.js"></script>
 <Footer />
 </Base>
