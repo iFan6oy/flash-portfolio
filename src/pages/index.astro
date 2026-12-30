@@ -23,8 +23,8 @@ const archive = projects.filter((p) => p.data.group === 'archive').sort(byOrder)
 
 // What each paired project is evidence of, in one plain phrase.
 const pairKicker: Record<string, string> = {
-  'flash-props': 'APIs, data, and AI agents',
-  chalkline: 'Practical AI product',
+  'flash-props': 'REST APIs and MCP tools',
+  chalkline: 'AI evaluation and lesson generation',
 };
 
 const experience = [
@@ -32,7 +32,7 @@ const experience = [
     role: 'Founder & Engineer',
     org: 'Flash AI Solutions',
     when: '2026 to present',
-    body: 'I build and operate Flashpoint, Flash Odds, Flash Props, Chalkline, and Commander. I handle product design, deployment, billing, and production support, and I build custom automations for clients.',
+    body: 'I built Commander to coordinate AI coding agents and Chalkline to help teachers create lessons with Next.js and React. I also run Flashpoint, Flash Odds, and Flash Props, where I expose the same sports data through a REST API for developers and an MCP server for AI assistants.',
   },
   {
     role: 'Application Developer',
@@ -55,10 +55,10 @@ const experience = [
     <section class="mx-auto max-w-6xl px-6 pb-20 pt-36 md:pb-28 md:pt-44">
       <p class="section-kicker">Jaylon Malone</p>
       <h1 class="mt-5 max-w-5xl text-[clamp(2.7rem,7vw,5.5rem)] font-semibold leading-[0.98] text-ink">
-        Application Developer & Software Engineer
+        Full-Stack Developer &amp; AI Engineer
       </h1>
       <p class="mt-7 max-w-3xl text-lg leading-relaxed text-ink-soft md:text-xl">
-        I build full-stack applications with TypeScript and Python. I run a paid sports data API, coordinate coding agents with a tool I built called Commander, and keep playback in sync across phones, desktops, and TVs.
+        I build tools that coordinate AI coding agents, check AI-generated lessons for teachers, and give assistants access to live sports data. I also build cross-platform media apps, including a native PS4 app in C++.
       </p>
       <div class="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm">
         <a class="rule-link" href="#work">Selected work</a>
@@ -186,16 +186,20 @@ const experience = [
         </div>
         <dl class="m-0">
           <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
-            <dt class="font-semibold text-ink">AI orchestration</dt>
-            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">I built Commander in TypeScript to route Claude Code and Codex jobs across computers through the Model Context Protocol (MCP). SQLite transactions keep two workers from claiming the same job.</dd>
+            <dt class="font-semibold text-ink">AI agent orchestration</dt>
+            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">I built Commander in TypeScript to route Claude Code and Codex jobs across computers through the Model Context Protocol (MCP). SQLite transactions prevent duplicate claims. Each job gets a separate Git worktree, and I can review progress and approvals from my phone.</dd>
           </div>
           <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
-            <dt class="font-semibold text-ink">AI evaluation</dt>
-            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">In Chalkline, I check generated exercises against rules, reference data, and a second model. Only rejected questions get rewritten. Regression tests cover 72 settings combinations for the original lesson format in the Next.js app.</dd>
+            <dt class="font-semibold text-ink">LLM evaluation</dt>
+            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">In Chalkline, I validate model output with Zod, check answers against rules and reference data, and use a second model for review. To keep costs down, I regenerate only the questions that fail review. Regression tests cover 72 combinations of lesson settings.</dd>
           </div>
           <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
             <dt class="font-semibold text-ink">Cross-platform apps</dt>
-            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">Flashpoint uses a Python backend to sync playback across Electron, React Native with Expo on iOS, and Kotlin with Jetpack Compose on Fire TV. I also built a PS4 client for browsing and playback.</dd>
+            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">Flashpoint uses a Python backend to sync playback across Electron, React Native with Expo on iOS, and Kotlin with Jetpack Compose on Fire TV.</dd>
+          </div>
+          <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
+            <dt class="font-semibold text-ink">C++ and PS4 graphics</dt>
+            <dd class="m-0 max-w-3xl leading-relaxed text-ink-soft">I built a native PS4 homebrew app with a C++ rendering core shared with PC. I tested controller input, matched rendered scenes pixel for pixel across platforms, and measured GPU frame times on the console.</dd>
           </div>
           <div class="grid gap-3 py-7 md:grid-cols-[180px_1fr] md:gap-10 border-t hairline">
             <dt class="font-semibold text-ink">API engineering</dt>
