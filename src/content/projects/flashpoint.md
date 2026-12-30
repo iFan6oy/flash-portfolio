@@ -15,6 +15,7 @@ diagram: flashpoint
 stack:
   - TypeScript
   - Python
+  - C++ (PS4)
   - Kotlin / Jetpack Compose
   - React Native / Expo
   - Preact / Vite (Tizen)
@@ -29,13 +30,15 @@ overview: >-
   to behave the same way on very different devices.
 highlights:
   - Four apps, one library. Desktop, iPhone, Fire TV, and Samsung TV share the same history, favorites, and what is playing right now.
-  - Home adapts to the moment. A game day, breaking news, or a late night gets a different layout instead of the same fixed grid.
+  - I built a native PS4 homebrew app for browsing and playing media with a controller. Its C++ graphics core also runs on PC.
   - Music search finds the real artist and their official releases, even when the catalog lists lookalike duplicates first.
   - The TV apps are built for a remote. Every screen works with a D-pad from across the room, and focus never gets stuck.
+  - Home adapts to the moment. A game day, breaking news, or a late night gets a different layout instead of the same fixed grid.
   - One device owns playback at a time, and an idle laptop or a sleeping TV can no longer hold onto the session.
   - When a video buffers, the system diagnoses why instead of blindly jumping to a different source.
 engineering:
   - "Four client runtimes over one Python backend: Electron on desktop, React Native with Expo on iPhone (over-the-air updates), Kotlin with Jetpack Compose on Fire TV, and Preact compiled for Samsung Tizen."
+  - "For the PS4 app, I built a C++ renderer without a game engine. I compared five test scenes pixel for pixel against the PC build. All five matched. In a separate set of 46 GPU tests on the console, the renderer met its 60 fps target across 9,200 measured frames with no late frames."
   - Contextual Home chooses between five layout recipes from real signals (time of day, live games for followed teams, news, what changed since the last visit), replacing a home screen that fired roughly 45 requests per open.
   - Canonical music search ranks artist candidates by catalog evidence and personal listening history, then renders artist pages progressively so the header appears before the heavier catalog data loads.
   - Episode continuation has one authority on the server with a Kotlin port on Fire TV, replacing nine separate code paths that could each decide an episode had ended.
