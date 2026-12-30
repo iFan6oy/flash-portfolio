@@ -1,0 +1,121 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 8134 >>
+stream
+BT /F2 19.79 Tf 0.12 0.31 0.47 rg 1 0 0 1 220.2 754.0 Tm (JAYLON MALONE) Tj ET
+BT /F2 11.18 Tf 0 0 0 rg 1 0 0 1 137.1 733.0 Tm (Full-Stack Developer | AI Engineering | Cross-Platform Systems) Tj ET
+BT /F1 9.55 Tf 0 0 0 rg 1 0 0 1 184.9 716.7 Tm (Mobile, AL | \(251\) 391-5222 | jaylon@flashaisolutions.org) Tj ET
+BT /F1 9.55 Tf 0.12 0.31 0.47 rg 1 0 0 1 118.9 703.9 Tm (flashaisolutions.org/work | github.com/iFan6oy | linkedin.com/in/jaylon-malone-3b306b37) Tj ET
+BT /F2 11.64 Tf 0.12 0.31 0.47 rg 1 0 0 1 42.0 683.0 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.12 0.31 0.47 RG 0.65 w 42 679.5 m 570 679.5 l S
+BT /F1 10.13 Tf 0 0 0 rg 1 0 0 1 42.0 667.9 Tm (Software engineer with experience in AI agent orchestration, commercial APIs and native applications. Built school) Tj ET
+BT /F1 10.13 Tf 0 0 0 rg 1 0 0 1 42.0 656.0 Tm (district workflows, a coding agent coordinator and a cross-device media platform with a custom C++ player for PS4.) Tj ET
+BT /F2 11.64 Tf 0.12 0.31 0.47 rg 1 0 0 1 42.0 627.8 Tm (TECHNICAL SKILLS) Tj ET
+0.12 0.31 0.47 RG 0.65 w 42 624.3 m 570 624.3 l S
+BT /F2 10.01 Tf 0 0 0 rg 1 0 0 1 42.0 612.7 Tm (Languages:) Tj ET
+BT /F1 10.01 Tf 0 0 0 rg 1 0 0 1 101.0 612.7 Tm (TypeScript, Python, JavaScript, Kotlin, C++, C#, SQL) Tj ET
+BT /F2 10.01 Tf 0 0 0 rg 1 0 0 1 42.0 601.3 Tm (Application:) Tj ET
+BT /F1 10.01 Tf 0 0 0 rg 1 0 0 1 102.6 601.3 Tm (React, SvelteKit/Svelte, React Native/Expo, Next.js, Preact, Electron, Jetpack Compose, Astro, Power) Tj ET
+BT /F1 10.01 Tf 0 0 0 rg 1 0 0 1 102.6 589.9 Tm (Apps) Tj ET
+BT /F2 10.01 Tf 0 0 0 rg 1 0 0 1 42.0 578.5 Tm (Backend & Data:) Tj ET
+BT /F1 10.01 Tf 0 0 0 rg 1 0 0 1 124.3 578.5 Tm (Node.js, Hono, Express, FastAPI, REST/OpenAPI, MCP, PostgreSQL, SQLite, Prisma, Drizzle, Zod,) Tj ET
+BT /F1 10.01 Tf 0 0 0 rg 1 0 0 1 124.3 567.0 Tm (JSON Schema) Tj ET
+BT /F2 10.01 Tf 0 0 0 rg 1 0 0 1 42.0 555.6 Tm (AI & Systems:) Tj ET
+BT /F1 10.01 Tf 0 0 0 rg 1 0 0 1 112.1 555.6 Tm (LLM pipelines, tool calling, grounding/verification, Linux, Docker, PM2, Caddy/Nginx, GitHub Actions,) Tj ET
+BT /F1 10.01 Tf 0 0 0 rg 1 0 0 1 112.1 544.2 Tm (Power Automate, SharePoint, Power BI) Tj ET
+BT /F2 11.64 Tf 0.12 0.31 0.47 rg 1 0 0 1 42.0 517.7 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.12 0.31 0.47 RG 0.65 w 42 514.2 m 570 514.2 l S
+BT /F2 10.36 Tf 0 0 0 rg 1 0 0 1 42.0 502.6 Tm (Flash AI Solutions | Founder & Engineer | Remote) Tj ET
+BT /F3 10.36 Tf 0 0 0 rg 1 0 0 1 482.5 502.6 Tm (Jan 2026 - Present) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 490.0 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 490.0 Tm (Built Commander, a TypeScript and MCP service routing Claude Code and Codex jobs across two machines. Isolated) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 478.8 Tm (changes with Git worktrees, prevented duplicate claims with SQLite transactions and streamed job status to a mobile) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 467.6 Tm (dashboard.) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 455.6 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 455.6 Tm (Developed Flashpoint for desktop, iOS, Fire TV and Samsung TV with a Python backend. Built a native C++ PS4) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 444.5 Tm (client and verified playback handoff from Fire TV in a 1080p console test.) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 432.5 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 432.5 Tm (Created BLACKLINE, an interactive PS4 transition that yields to the first video frame. Measured 8-10 ms of road) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 421.3 Tm (rendering per frame in the console test.) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 409.3 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 409.3 Tm (Built Flash Odds \(SvelteKit 2, Svelte 5, ECharts\), a live sports stats site with cross-sport player search,) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 398.1 Tm (player/team/match pages, comparisons, and visual leaderboards, server-side Free/Pro gating, SWR caching, and) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 387.0 Tm (continuous deployment with automatic rollback.) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 375.0 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 375.0 Tm (Shipped Flash Props, a commercial sports/esports data API with generated OpenAPI docs and a remote MCP server) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 363.8 Tm (for AI agents over the same typed models, HMAC-hashed keys, tiered limits, Stripe billing, and a 14M+ snapshot) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 352.6 Tm (line-history archive.) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 340.6 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 340.6 Tm (Operate the stack on a Linux VPS \(PM2, Caddy, systemd\) and publish reusable components extracted from shipped) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 329.4 Tm (systems, including a TV focus-navigation library and a cross-device continuity playbook.) Tj ET
+BT /F2 10.36 Tf 0 0 0 rg 1 0 0 1 42.0 317.5 Tm (Mobile County Public Schools | Application Developer | Mobile, AL) Tj ET
+BT /F3 10.36 Tf 0 0 0 rg 1 0 0 1 476.1 317.5 Tm (Apr 2024 - Jan 2026) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 304.9 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 304.9 Tm (Owned the district travel reimbursement and voucher platform across Power Apps, Power Automate, SharePoint, and) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 293.7 Tm (Microsoft 365, consolidating three applications into one approval pipeline.) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 281.7 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 281.7 Tm (Implemented GL processing, audit trails, role-based routing, mileage calculations, dynamic approvals, notifications,) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 270.5 Tm (and production error handling, also built discipline referral and district asset-tracking applications.) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 258.6 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 258.6 Tm (Automated HTML-to-PDF compliance documents, optimized OData queries with batching, and built Power BI) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 247.4 Tm (reporting from SharePoint and SQL data sources.) Tj ET
+BT /F2 10.36 Tf 0 0 0 rg 1 0 0 1 42.0 235.4 Tm (Keesler Federal Credit Union | Software Development Intern | Mobile, AL) Tj ET
+BT /F3 10.36 Tf 0 0 0 rg 1 0 0 1 471.5 235.4 Tm (May 2022 - Mar 2023) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 222.8 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 222.8 Tm (Built process automation with UiPath and Power Platform, wrote SQL reporting, created Power BI dashboards, and) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 211.6 Tm (wrote PowerShell/VB scripts for internal support automation.) Tj ET
+BT /F2 11.64 Tf 0.12 0.31 0.47 rg 1 0 0 1 42.0 184.5 Tm (SELECTED ENGINEERING WORK) Tj ET
+0.12 0.31 0.47 RG 0.65 w 42 181.0 m 570 181.0 l S
+BT /F2 10.36 Tf 0 0 0 rg 1 0 0 1 42.0 169.4 Tm (Chalkline | TypeScript, Next.js 16, React 19, Zod, Vitest) Tj ET
+BT /F3 10.36 Tf 0 0 0 rg 1 0 0 1 547.0 169.4 Tm (2026) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 156.8 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 156.8 Tm (Built a lesson generator that validated exercises with code, reference data and a second model. Regenerated only) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 145.6 Tm (rejected items and covered 72 lesson configurations with regression tests.) Tj ET
+BT /F2 10.36 Tf 0 0 0 rg 1 0 0 1 42.0 133.6 Tm (TV Focus Navigation Kit | Kotlin, Jetpack Compose for TV, Gradle) Tj ET
+BT /F3 10.36 Tf 0 0 0 rg 1 0 0 1 547.0 133.6 Tm (2026) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 46.7 121.1 Tm (-) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 121.1 Tm (Extracted hard D-pad behavior from a shipped Fire TV client into a public library and demo covering bring-into-view,) Tj ET
+BT /F1 9.78 Tf 0 0 0 rg 1 0 0 1 58.3 109.9 Tm (hero scroll-race protection, cross-zone focus resolution, and restore-on-back.) Tj ET
+BT /F2 11.64 Tf 0.12 0.31 0.47 rg 1 0 0 1 42.0 82.8 Tm (EDUCATION) Tj ET
+0.12 0.31 0.47 RG 0.65 w 42 79.3 m 570 79.3 l S
+BT /F1 10.36 Tf 0 0 0 rg 1 0 0 1 42.0 67.6 Tm (Bachelor of Science in Computer Science | University of South Alabama | 2023) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Title (Jaylon Malone Resume) /Author (Jaylon Malone) /Subject (Software Engineering Resume) >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000267 00000 n 
+0000008452 00000 n 
+0000008549 00000 n 
+0000008651 00000 n 
+0000008756 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R /Info 8 0 R >>
+startxref
+8870
+%%EOF

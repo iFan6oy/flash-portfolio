@@ -33,7 +33,7 @@ engineering:
   - "Three layers with one job each: a fast presence channel that may be briefly wrong, a durable store that must never be wrong, and an authority that resolves conflicts between them."
   - A contract module freezes the wire format at a fixed field set, so clients on an app store, a TV store, and side-loaded builds can lag behind the backend safely.
   - Conflict resolution lives in a rulebook of named, separately tested guard rules instead of conditionals scattered through the code.
-  - The authority runs in shadow mode on real traffic with no production readers, so a bug in the new code cannot affect playback while it is being found.
+  - I initially ran the authority in shadow mode on real traffic so I could find disagreements before they affected playback.
 links:
   repo: https://github.com/iFan6oy/cross-device-continuity-playbook
   repoLabel: Read the public playbook
@@ -98,9 +98,9 @@ hardProblems:
       a list of specific, fixable causes, including a sleeping TV that kept
       reporting itself as idle and held the session for hours.
 result:
-  - The authority, contracts, rulebook, and tests are built and running in shadow mode in production.
-  - It does not control playback yet. The existing system still owns the session, and recent ownership fixes were made there.
-  - The next step is a full day of real multi-device use with the two systems agreeing before any control is handed over.
+  - I built the contracts and rulebook, then compared the new decisions with the original system in production.
+  - During the comparison period the original system kept control of playback.
+  - The migration plan required a full day of agreement across devices before switching control.
   - The migration pattern is published as a public playbook, with the specific infrastructure abstracted out.
 ---
 

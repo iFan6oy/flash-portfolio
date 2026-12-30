@@ -1,8 +1,7 @@
 ---
 title: Flashpoint
-tagline: A personal media platform I use every day on my desktop, iPhone, Fire TV, and Samsung TV. The same library and playback follow me from screen to screen, and each app is built natively for its device.
-description: Flashpoint is a cross-device media platform with native desktop, iPhone, Fire TV, and Samsung TV apps sharing one library and one playback session. Case study by Jaylon Malone.
-cover: /covers/flashpoint-firetv.webp
+tagline: I built a media platform for desktop, iPhone, Fire TV and Samsung TV, then added a native PS4 player with a C++ renderer, a shared Night Binge queue and interactive bumpers.
+description: Jaylon Malone built Flashpoint, a cross-device media platform with a native C++ PS4 player, BLACKLINE bumpers, Still Water controls and Fire TV handoff.
 category: media
 group: flagship
 role: Architect and sole developer
@@ -29,7 +28,7 @@ overview: >-
   is the project where I have learned the most about building software that has
   to behave the same way on very different devices.
 highlights:
-  - Four apps, one library. Desktop, iPhone, Fire TV, and Samsung TV share the same history, favorites, and what is playing right now.
+  - One library across the original four clients. Desktop, iPhone, Fire TV, and Samsung TV share the same history, favorites, and what is playing right now.
   - I built a native PS4 homebrew app for browsing and playing media with a controller. Its C++ graphics core also runs on PC.
   - Music search finds the real artist and their official releases, even when the catalog lists lookalike duplicates first.
   - The TV apps are built for a remote. Every screen works with a D-pad from across the room, and focus never gets stuck.
@@ -37,7 +36,7 @@ highlights:
   - One device owns playback at a time, and an idle laptop or a sleeping TV can no longer hold onto the session.
   - When a video buffers, the system diagnoses why instead of blindly jumping to a different source.
 engineering:
-  - "Four client runtimes over one Python backend: Electron on desktop, React Native with Expo on iPhone (over-the-air updates), Kotlin with Jetpack Compose on Fire TV, and Preact compiled for Samsung Tizen."
+  - "The original clients share a Python backend: Electron on desktop, React Native with Expo on iPhone (over-the-air updates), Kotlin with Jetpack Compose on Fire TV, and Preact compiled for Samsung Tizen."
   - "For the PS4 app, I built a C++ renderer without a game engine. I compared five test scenes pixel for pixel against the PC build. All five matched. In a separate set of 46 GPU tests on the console, the renderer met its 60 fps target across 9,200 measured frames with no late frames."
   - Contextual Home chooses between five layout recipes from real signals (time of day, live games for followed teams, news, what changed since the last visit), replacing a home screen that fired roughly 45 requests per open.
   - Canonical music search ranks artist candidates by catalog evidence and personal listening history, then renders artist pages progressively so the header appears before the heavier catalog data loads.
@@ -47,7 +46,7 @@ engineering:
 links: {}
 related:
   - slug: session-brain
-    label: "Deep dive: keeping playback in sync across four devices"
+    label: "Deep dive: keeping the original four clients in sync"
   - slug: tv-focus-kit
     label: The TV remote-navigation library extracted from the Fire TV app
 problem: >-
@@ -60,11 +59,11 @@ constraints:
   - A Fire TV stick and a Samsung television are slow, memory-constrained devices. Something that feels fine on a laptop can stutter there.
   - Televisions are driven by a remote, not a mouse. Focus has to be obvious from across a room and can never dead-end.
   - Outside metadata and media sources are inconsistent and change without warning, so the app has to degrade gracefully instead of failing.
-  - I build it alone. Four apps means every shared piece has to earn its keep, or it becomes four times the maintenance.
+  - I maintain the clients myself, so shared playback rules live behind a common interface.
 architecture: >-
   A Python service on a Linux server owns the shared work: finding playable
   sources, matching titles and artists to the right identity, per-profile library
-  state, and an event log that other tools read. Four clients sit on top of it.
+  state, and an event log that other tools read. The original four clients connect directly. The PS4 uses a separate playback helper.
   Fast, short-lived presence (which device is here, what is playing this second)
   moves over a lightweight channel that is allowed to be briefly wrong. Anything
   that must survive a refresh, like resume position and history, goes to durable
@@ -75,11 +74,11 @@ decisions:
     body: >-
       The TVs are the reason. Remote-control focus and memory behavior on a Fire
       TV stick or a Samsung panel are platform problems, not styling problems. One
-      shared web view would have made all four apps equally mediocre on the two
+      shared web view would have made the original four apps equally hard to use on the two
       screens that matter most in a living room.
   - title: Freeze the shared message format before changing the clients
     body: >-
-      The four apps update on different schedules: an app store, a TV store, and
+      The original four apps update on different schedules: an app store, a TV store, and
       side-loaded builds. Freezing the heartbeat message at a fixed set of fields
       lets the backend evolve without forcing every app to update in lockstep.
   - title: Decide the source once, then protect that decision
@@ -122,9 +121,9 @@ hardProblems:
       the nav. The fix pins the list while the hero holds focus instead of relying
       on a fixed delay, and that pattern is now a public library.
 result:
-  - In daily use across desktop, iPhone, Fire TV, and Samsung TV.
-  - "Recent work shipped in September 2026: the adaptive desktop Home, canonical music search with real artist pages, a sports home with live game state, live local news on Home, and the playback-reliability work."
-  - A new session authority is built and running in shadow mode next to the existing system. It does not control playback yet; see the Session Brain deep dive.
+  - Desktop, iPhone, Fire TV and Samsung TV share a library. I tested the PS4 client on the console with the same Night Binge lineup.
+  - "In December I added Flashpoint City bumpers on desktop and tested the BLACKLINE renderer and episode transitions on PS4."
+  - The Session Brain case study covers the original migration and the tests for conflicting playback state.
   - Several reusable pieces have been extracted and published as open source, including the TV focus kit and the cross-device continuity playbook.
 ---
 
@@ -134,5 +133,4 @@ parts that generalize have been pulled out, documented, and published on their
 own, which is where most of the public repositories on this site came from.
 
 > Presented as a sanitized case study. No personal data, credentials, or private
-> integrations are shown. The screenshot is the Fire TV app's home screen with
-> remote focus on the first Continue Watching card.
+> integrations are shown. The gallery labels console captures and PC test builds separately.

@@ -10,16 +10,6 @@ status: Live
 featured: true
 order: 2
 private: true
-screenshots:
-  - src: ../../assets/screens/flash-odds-home.png
-    alt: Flash Odds homepage showing sport status chips, the headline "See the line. Get another opinion.", a featured NFL game with three player lines compared against Flash projections, and a cross-sport player search.
-    caption: The homepage. Sports carry live or offseason status, a featured game shows posted lines beside Flash projections, and search works across every supported sport. Captured from the live site, September 2026.
-  - src: ../../assets/screens/flash-odds-player.png
-    alt: Flash Odds player page for Kevin Durant with a Stat Explorer showing points in each of his last 10 games, and free season stat previews for points, rebounds, assists, and combined stats.
-    caption: A player page in the offseason. Recorded results are free and kept visually separate from Flash's model output; deeper projections and splits are Pro.
-  - src: ../../assets/screens/flash-odds-stats.png
-    alt: Flash Odds NFL Analytics page with a histogram of Flash projections versus sportsbook lines, sample-strength bars, projection basis, and market coverage bars.
-    caption: The NFL analytics page visualizes the whole board, including how many games stand behind each projection and which markets Flash actually models.
 overview: >-
   Flash Odds is a sports site for people who follow player stats and player props.
   Search for a player in any supported sport, see how they have actually played
@@ -128,4 +118,4 @@ directly. Every page is a question a fan actually asks (how has this player been
 playing, how does he compare, is this line out of step with his history) answered
 with real data first and the model second.
 
-> Screenshots were captured from the live site. The source is private.
+> The source is private.

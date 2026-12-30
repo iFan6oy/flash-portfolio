@@ -21,7 +21,7 @@ export interface Diagram {
 export const DIAGRAMS: Record<string, Diagram> = {
   flashpoint: {
     caption:
-      'Four client runtimes share one session authority. Presence is fast and lossy, durable state is exact, and the authority resolves the two when they disagree.',
+      'The original four client runtimes share one session authority. Presence is fast and lossy, durable state is exact, and the authority resolves the two when they disagree.',
     layers: [
       {
         rail: 'Clients',
@@ -84,7 +84,7 @@ export const DIAGRAMS: Record<string, Diagram> = {
         rail: 'Interfaces',
         nodes: [
           { label: 'REST API', note: 'OpenAPI 3.1, tiered keys' },
-          { label: 'MCP server', note: '12 tools, streamable HTTP' },
+          { label: 'MCP server', note: '25 tools, streamable HTTP' },
         ],
       },
       {

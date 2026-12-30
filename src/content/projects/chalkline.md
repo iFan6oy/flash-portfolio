@@ -1,12 +1,12 @@
 ---
 title: Chalkline
-tagline: Teachers describe what they are teaching and get a finished, printable lesson package, while the system checks the answer keys before a teacher ever sees them.
+tagline: I built a lesson planner that checked AI-generated exercises and answer keys before teachers printed them. The hosted app is now retired.
 description: Chalkline turns a teacher's topic into editable, printable lessons, worksheets, and activities with verified answer keys, account privacy, and print-ready output. Case study by Jaylon Malone.
 category: ai
 group: selected
 role: Solo developer
 year: 2026
-status: Live
+status: Archived
 featured: true
 order: 4
 private: true
@@ -25,7 +25,7 @@ highlights:
   - Most follow-up formats (quizzes, bingo sets, alternate versions) are rearrangements of the teacher's own content, so they are instant and free to produce.
   - Print-ready output with correct page breaks, paper sizes, and separate student and teacher copies, plus a projector view for class.
   - Private by default. A teacher's work is visible only to their account unless they create a read-only share link.
-  - Live with accounts, email verification, and subscription billing.
+  - Shipped with accounts, email verification and subscription billing.
 engineering:
   - Next.js 16 and React 19 with TypeScript and Zod 4. Model output is parsed and validated item by item against schemas, with one targeted repair round before an item is rejected.
   - "Three tiers of checks: deterministic rules in code, checks against curated reference data, and a review model from a different vendor that answers named yes-or-no criteria."
@@ -44,8 +44,7 @@ stack:
   - Puppeteer
   - Stripe
   - Vitest
-links:
-  live: https://chalkline.flashodds.live/
+links: {}
 problem: >-
   Teachers do not need another chatbot. They need the finished package: an
   explanation, graded practice, an activity, an exit ticket, homework, and an answer
@@ -101,7 +100,7 @@ hardProblems:
       Getting student copies, teacher copies, and answer keys to paginate cleanly
       across paper sizes took more iteration than the generation logic did.
 result:
-  - Live at chalkline.flashodds.live with sign-up, email verification, subscription billing, sharing, print, PDF, and projector views.
+  - I retired the hosted app. This case study documents the released version, including PDF export, sharing and classroom projection.
   - Three subjects supported. Math is limited on purpose to the topic families the code can verify exactly, and science and history are gated until their checks exist.
   - Early stage. It is a working product, not one with a large user base yet.
 ---

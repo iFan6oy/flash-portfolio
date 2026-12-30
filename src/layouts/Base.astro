@@ -9,7 +9,7 @@ interface Props {
 }
 
 const {
-  title = 'Jaylon Malone · Application Developer and Software Engineer',
+  title = 'Jaylon Malone · Full-Stack Developer and AI Engineer',
   description =
     'Jaylon Malone builds software people use: web apps, APIs, automation, AI-powered products, and apps for phones, PCs, and TVs. Case studies include Flashpoint, Flash Odds, Flash Props, and Chalkline.',
   ogImage,
@@ -17,7 +17,7 @@ const {
 
 const base = import.meta.env.BASE_URL;
 const shareCard = new URL(
-  ogImage ? base + ogImage.replace(/^\//, '') : `${base}og.png`,
+  ogImage ? base + ogImage.replace(/^\//, '') : `${base}studio/night.jpg`,
   Astro.site
 ).href;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -26,7 +26,7 @@ const personLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Jaylon Malone',
-  jobTitle: 'Application Developer and Software Engineer',
+  jobTitle: 'Full-Stack Developer and AI Engineer',
   image: new URL(headshot.src, Astro.site).href,
   url: new URL(base, Astro.site).href,
   email: 'mailto:jaylon@flashaisolutions.org',
@@ -71,12 +71,12 @@ const personLd = {
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content="Jaylon Malone" />
     <meta property="og:image" content={shareCard} />
-    <meta property="og:image:alt" content="Jaylon Malone, application developer and software engineer" />
+    <meta property="og:image:alt" content="BLACKLINE 01, an animated insert from Jaylon Malone’s PS4 media player" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={shareCard} />
-    <meta name="theme-color" content="#0b0b0c" />
+    <meta name="theme-color" content="#0b1111" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -88,7 +88,7 @@ const personLd = {
     <script type="application/ld+json" set:html={JSON.stringify(personLd)} />
     <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
     <script defer src="/_vercel/insights/script.js"></script>
-  </head>
+  <link rel="stylesheet" href="/work/studio/portfolio.css"><script is:inline defer src="/work/studio/lab.js"></script></head>
   <body class="min-h-screen antialiased">
     <a href="#main" class="skip-link">Skip to content</a>
     <slot />

@@ -27,8 +27,8 @@ highlights:
   - Keeps line history, so a caller can see how a number moved, not just where it sits now, and graded results once games finish.
   - Free tier plus paid plans, with self-serve keys, usage limits, and subscription billing built in from day one.
 engineering:
-  - "Hono on Node with routes declared as Zod schemas. The OpenAPI 3.1 document and the interactive reference are generated from those schemas, and 15 documented REST paths cover sports, markets, games, props, player props, history, movement, changes, player context, evidence, leaders, and visuals."
-  - A remote MCP server with 12 tools, listed in the official MCP Registry. Tools are shaped around the questions an agent asks, such as finding a game from two team names, rather than mirroring tables. Two discovery tools work without a key, so an agent can learn what exists before authenticating.
+  - "Hono on Node with routes declared as Zod schemas. The OpenAPI 3.1 document and the interactive reference are generated from those schemas, and the documented REST paths cover sports, markets, games, props, player props, history, movement, changes, player context, evidence, leaders, and visuals."
+  - A remote MCP server with 25 tools, listed in the official MCP Registry. Tools are shaped around the questions an agent asks, such as finding a game from two team names, rather than mirroring tables. Four discovery tools work without a key, so an agent can learn what exists before authenticating.
   - "API keys are stored as HMAC-SHA256 hashes with only a short prefix in plaintext. REST and MCP share one authentication path, so expiry and tier limits behave the same on both."
   - "Two processes: a data worker is the only thing allowed to call outside providers, and the API serves only local data. An upstream outage cannot stall request handling."
   - A historical archive of more than 14 million line snapshots, graded into results after games settle, powering history and movement endpoints.
@@ -87,8 +87,7 @@ decisions:
     body: >-
       Challenger projection models are frozen and registered before they are
       judged, every look at the held-out data is recorded, and a spent holdout
-      forces a new version. The September NFL, college football, and NBA
-      challengers are running in shadow under this rule and are not serving yet.
+      forces a new version. I tested the September NFL, college football and NBA challengers against production traffic before considering a rollout.
   - title: Build it dark when the rights are not clear
     body: >-
       Multi-book market consensus is built and deployed, but switched off, until

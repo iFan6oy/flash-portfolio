@@ -1,7 +1,6 @@
 ---
 title: OpenClaw
 tagline: A long-running autonomous agent, and the grounding mechanism I had to build after it started reporting work it had never done.
-cover: /covers/openclaw.png
 category: ai
 group: supporting
 capability: AI agents with human approval

@@ -95,30 +95,31 @@ function layout(scale) {
   S = scale; y = TOP; ops = [];
 
   centered('JAYLON MALONE', 17, 'F2', BLUE); y -= s(18);
-  centered('Application Developer | Software Engineer | Full-Stack, APIs, Automation & AI', 9.6, 'F2', '0 0 0'); y -= s(14);
+  centered('Full-Stack Developer | AI Engineering | Cross-Platform Systems', 9.6, 'F2', '0 0 0'); y -= s(14);
   centered('Mobile, AL | (251) 391-5222 | jaylon@flashaisolutions.org', 8.2, 'F1', '0 0 0'); y -= s(11);
   centered('flashaisolutions.org/work | github.com/iFan6oy | linkedin.com/in/jaylon-malone-3b306b37', 8.2, 'F1', BLUE); y -= s(5);
 
   section('Professional Summary');
-  para('Application developer with a B.S. in Computer Science and professional experience building production business applications. Builds and operates software end to end: consumer web apps, commercial APIs and data products, AI-assisted products, automation, and native apps for iPhone, desktop, Fire TV, and Samsung TV. Works across TypeScript, Python, Kotlin, C#, SQL, SvelteKit, React/Next.js, React Native, Power Platform, and PostgreSQL/SQLite.', 8.7, 10.2);
+  para('Software engineer with experience in AI agent orchestration, commercial APIs and native applications. Built school district workflows, a coding agent coordinator and a cross-device media platform with a custom C++ player for PS4.', 8.7, 10.2);
 
   section('Technical Skills');
-  skill('Languages', 'TypeScript, Python, JavaScript, Kotlin, C#, SQL');
+  skill('Languages', 'TypeScript, Python, JavaScript, Kotlin, C++, C#, SQL');
   skill('Application', 'React, SvelteKit/Svelte, React Native/Expo, Next.js, Preact, Electron, Jetpack Compose, Astro, Power Apps');
   skill('Backend & Data', 'Node.js, Hono, Express, FastAPI, REST/OpenAPI, MCP, PostgreSQL, SQLite, Prisma, Drizzle, Zod, JSON Schema');
   skill('AI & Systems', 'LLM pipelines, tool calling, grounding/verification, Linux, Docker, PM2, Caddy/Nginx, GitHub Actions, Power Automate, SharePoint, Power BI');
 
   section('Professional Experience');
   entry('Flash AI Solutions | Founder & Engineer | Remote', 'Jan 2026 - Present');
-  bullet('Build and operate production software across AI systems, APIs/data products, automation, and cross-device applications, owning architecture, implementation, deployment, monitoring, and iteration.');
-  bullet('Built Flashpoint, a daily-use media platform with native apps on Electron, React Native, Kotlin/Jetpack Compose (Fire TV), and Preact (Samsung Tizen) sharing one library and playback session; shipped an adaptive home screen, canonical music search with artist pages, and device-ownership fixes.');
-  bullet('Built Flash Odds (SvelteKit 2, Svelte 5, ECharts), a live sports stats site with cross-sport player search, player/team/match pages, comparisons, and visual leaderboards; server-side Free/Pro gating, SWR caching, and continuous deployment with automatic rollback.');
-  bullet('Shipped Flash Props, a commercial sports/esports data API with generated OpenAPI docs and a 12-tool MCP server for AI agents over the same typed models; HMAC-hashed keys, tiered limits, Stripe billing, and a 14M+ snapshot line-history archive.');
+  bullet('Built Commander, a TypeScript and MCP service routing Claude Code and Codex jobs across two machines. Isolated changes with Git worktrees, prevented duplicate claims with SQLite transactions and streamed job status to a mobile dashboard.');
+  bullet('Developed Flashpoint for desktop, iOS, Fire TV and Samsung TV with a Python backend. Built a native C++ PS4 client and verified playback handoff from Fire TV in a 1080p console test.');
+  bullet('Created BLACKLINE, an interactive PS4 transition that yields to the first video frame. Measured 8-10 ms of road rendering per frame in the console test.');
+  bullet('Built Flash Odds (SvelteKit 2, Svelte 5, ECharts), a live sports stats site with cross-sport player search, player/team/match pages, comparisons, and visual leaderboards, server-side Free/Pro gating, SWR caching, and continuous deployment with automatic rollback.');
+  bullet('Shipped Flash Props, a commercial sports/esports data API with generated OpenAPI docs and a remote MCP server for AI agents over the same typed models, HMAC-hashed keys, tiered limits, Stripe billing, and a 14M+ snapshot line-history archive.');
   bullet('Operate the stack on a Linux VPS (PM2, Caddy, systemd) and publish reusable components extracted from shipped systems, including a TV focus-navigation library and a cross-device continuity playbook.');
 
   entry('Mobile County Public Schools | Application Developer | Mobile, AL', 'Apr 2024 - Jan 2026');
   bullet('Owned the district travel reimbursement and voucher platform across Power Apps, Power Automate, SharePoint, and Microsoft 365, consolidating three applications into one approval pipeline.');
-  bullet('Implemented GL processing, audit trails, role-based routing, mileage calculations, dynamic approvals, notifications, and production error handling; also built discipline referral and district asset-tracking applications.');
+  bullet('Implemented GL processing, audit trails, role-based routing, mileage calculations, dynamic approvals, notifications, and production error handling, also built discipline referral and district asset-tracking applications.');
   bullet('Automated HTML-to-PDF compliance documents, optimized OData queries with batching, and built Power BI reporting from SharePoint and SQL data sources.');
 
   entry('Keesler Federal Credit Union | Software Development Intern | Mobile, AL', 'May 2022 - Mar 2023');
@@ -126,7 +127,7 @@ function layout(scale) {
 
   section('Selected Engineering Work');
   entry('Chalkline | TypeScript, Next.js 16, React 19, Zod, Vitest', '2026');
-  bullet('Built a live teaching-materials app that turns a topic into printable lessons and worksheets; model output is schema-validated and answer keys are independently checked (math computed in code), with ~1,900 automated tests.');
+  bullet('Built a lesson generator that validated exercises with code, reference data and a second model. Regenerated only rejected items and covered 72 lesson configurations with regression tests.');
   entry('TV Focus Navigation Kit | Kotlin, Jetpack Compose for TV, Gradle', '2026');
   bullet('Extracted hard D-pad behavior from a shipped Fire TV client into a public library and demo covering bring-into-view, hero scroll-race protection, cross-zone focus resolution, and restore-on-back.');
 

@@ -1,0 +1,21 @@
+---
+import Base from "../layouts/Base.astro";
+import Nav from "../components/Nav.astro";
+import Footer from "../components/Footer.astro";
+---
+<Base title="BLACKLINE 01 | Jaylon Malone" description="Watch the animated insert, simulate a playback delay and see the PS4 measurements behind Flashpoint’s interactive bumper.">
+<Nav />
+<main class="folio rail" id="main"><section class="band"><a class="back" href="/work/flashpoint/">← Flashpoint</a>
+<div class="feature"><div><p class="cap">Interactive bumper / PS4 · C++</p><h1 class="headline">BLACKLINE <i>01</i></h1><p class="lead">When one episode ended, the old Play screen flashed back. I replaced that gap with a wet highway you can steer through while the next episode opens.</p></div><figure class="reel"><video controls playsinline preload="none" width="1280" height="720" poster="/work/studio/night.jpg" aria-label="BLACKLINE 01, six-second animated insert with ambient sound and no speech" src="/work/studio/blackline.mp4"></video><figcaption><span>BLACKLINE 01</span> PS4 bumper · 6s animated insert</figcaption><details><summary>Scene description</summary><p>Two passengers drive through a tunnel at night. A phone buzzes, the passenger flips it open and the driver glances across. Tires hiss on wet pavement. No dialogue.</p></details></figure></div></section>
+<section class="band story"><div><p class="cap">01 / Timing</p><h2>The player has <i>the last word.</i></h2><p>Try a fast start, a slow one or Night Binge. The bumper can use time the player already needs. It never gets to add time to finish the animation.</p></div>
+<div class="lab panel" data-timing><p class="cap">PS4 logic simulation · BLACKLINE enabled</p><button type="button" aria-pressed="true" data-mode="episode">Next episode</button><button type="button" aria-pressed="false" data-mode="night">Night Binge</button><button type="button" aria-pressed="false" data-mode="reduced">Reduced motion</button><label for="delay">Time until the first frame</label><input id="delay" type="range" min="0" max="15" value="6.7" step=".1"><output aria-live="polite">6.7 s load · 6.2 s of road</output><p>First 0.5 s in black. The first video frame ends the transition immediately.</p></div></section>
+<section class="band"><p class="cap">02 / Replay</p><h2>Twelve seconds, <i>two ways to play.</i></h2><figure class="reel"><img loading="lazy" src="/work/studio/console.jpg" alt="PS4 captures showing traffic, the animated phone call and the tunnel" width="1440" height="540"><figcaption>Console captures · 29 December 2026</figcaption></figure>
+<div class="job"><div><small>0 – 3 s</small><h3>The road</h3></div><p>The console draws the cars, reflections and wet pavement. The left stick steers. Leave it alone and the car drives itself. The engine and tire sounds are synthesized on the console.</p></div>
+<div class="job"><div><small>3 – 9 s</small><h3>The phone call</h3></div><p>In the standalone replay, two animated shots cut to the cabin. I joined them at 24 fps, used the extra audio at the cut to smooth the seam and mixed in the wet road. If the clip isn’t ready, the drive continues.</p></div>
+<div class="job"><div><small>9 – 12 s</small><h3>The tunnel</h3></div><p>The car accelerates toward the title mark. Reduced motion slows the replay and removes the rain and speed effects.</p></div>
+<div class="job"><div><small>During playback</small><h3>Keep the decoder free</h3></div><p>The optional episode transition uses the road without the movie insert because the next episode needs the same player. Night Binge and reduced motion keep a quiet cover. Circle cancels the transition and the pending start.</p></div></section>
+<section class="band"><p class="cap">03 / Hardware test · 29 December 2026</p><h2>Measured on my PS4</h2><div class="tally"><div><strong>48,597</strong>Frames measured in timing windows. None exceeded the 25 ms late-frame threshold.</div>
+<div><strong>8–10 ms</strong>Time spent drawing the road inside a 16.7 ms frame budget.</div>
+<div><strong>385 MB</strong>Free memory after both the first and eighth runs.</div></div><div class="actions"><a class="more" href="/work/flashpoint/">See the player and Fire TV handoff ↗</a></div></section></main>
+<Footer />
+</Base>

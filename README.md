@@ -4,7 +4,7 @@ Personal engineering portfolio for Jaylon Malone, deployed at
 **https://www.flashaisolutions.org/work/**.
 
 The site is a hiring surface first. It presents production work, professional
-experience, and open-source evidence with a restrained editorial UI instead of a
+experience, and open-source evidence with a project-led editorial UI instead of a
 product-dashboard or sci-fi aesthetic.
 
 ## Stack
@@ -13,7 +13,7 @@ product-dashboard or sci-fi aesthetic.
 - Tailwind 4 via `@tailwindcss/vite`
 - Astro content collections with Zod validation
 - `@astrojs/sitemap`
-- Minimal inline JavaScript only for navigation and progressive reveal
+- Small client-side simulations for job claims and playback delay
 
 ## Run
 
@@ -45,6 +45,10 @@ src/
   layouts/Base.astro      SEO, JSON-LD, accessibility, reveal observer
   styles/global.css       neutral design tokens and shared accessibility rules
 ```
+
+## December 2026 edition
+
+The homepage, Commander and BLACKLINE use Astro pages. Shared styling, interactive examples and approved PS4 media live in public/studio. The six-second video is the insert only. Never describe it as the full replay. The other project routes use the collection and [slug].astro. Keep console measurements separate from PC captures.
 
 ## Portfolio design rules
 
