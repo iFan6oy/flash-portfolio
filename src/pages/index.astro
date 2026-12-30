@@ -28,18 +28,17 @@ import Footer from "../components/Footer.astro";
 </div>
     <div class="note">
       <h2 id="fp-heading"><a href="/work/flashpoint/">Flashpoint</a></h2>
-      <p>My PS4 media player used to flash the wrong show’s menu between episodes.</p>
-      <p>I replaced it with a road you can steer down. The instant the video starts, the road disappears.</p>
-      <p class="aside">This browser version adapts the steering and camera from my C++ player. The console draws the road in 8–10 ms per frame.</p>
-      <div class="links"><a href="/work/blackline/">How I made BLACKLINE</a><a href="/work/flashpoint/">Inside the PS4 player</a></div>
+      <p>I built a PS4 media player with a loading screen you can drive. As soon as the next episode starts, the road disappears.</p>
+      <p class="aside">This browser demo borrows the camera and steering from my C++ renderer on PS4.</p>
+      <div class="links"><a href="/work/blackline/">Making BLACKLINE</a><a href="/work/flashpoint/">PS4 player</a></div>
     </div>
   </section>
   <section class="band feature ai" id="ai">
     <div>
       <h2><a href="/work/commander/">Commander</a></h2>
-      <p>My laptop and desktop both run coding agents. When they ask for work at the same time, how do I stop them from taking the same job?</p>
-      <p>I put the decision in a SQLite transaction. The first worker claims the job, the second sees it’s taken, and I can follow the tests from my phone.</p>
-      <a class="more" href="/work/commander/">Read about the TypeScript coordinator</a>
+      <p>I built Commander to coordinate AI coding agents across my laptop and desktop.</p>
+      <p>A SQLite transaction keeps two agents from taking the same job. I can follow their tests from my phone.</p>
+      <a class="more" href="/work/commander/">Inside Commander</a>
     </div>
     <div class="lab panel" data-queue>
   <p class="cap">Try a job claim · Local simulation</p>

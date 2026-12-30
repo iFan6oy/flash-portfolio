@@ -202,15 +202,23 @@ if(change) change.onclick=()=>{
   if(active){film.currentTime=0;film.play().catch(()=>{});}
   else {film.pause();play.focus({preventScroll:true});}
 };
-let pointer=null;
+let pointer=null,originY=0;
 canvas.style.touchAction='pan-y';
 canvas.onpointerdown=e=>{
   canvas.setPointerCapture(e.pointerId);
-  pointer=e.clientX;start();
+  pointer=e.clientX;originY=e.clientY;
+  if(e.pointerType!=="touch")start();
 };
 canvas.onpointermove=e=>{
- if(pointer!==null)drive=clamp((e.clientX-pointer)/40,-1,1);
+ if(pointer===null)return;
+ const dx=e.clientX-pointer;
+ if(!run){
+  if(Math.abs(dx)<8 || Math.abs(dx)<Math.abs(e.clientY-originY))return;
+  start();
+ }
+ drive=clamp(dx/40,-1,1);
 };
+canvas.onclick=()=>{if(!run)start()};
 canvas.onlostpointercapture=canvas.onpointercancel=()=>{pointer=null;drive=0};
 road.onkeydown=e=>{
  if(road.classList.contains('watching')){if(e.key==='Escape')change.click();return}
@@ -225,4 +233,21 @@ road.onfocusout=()=>{drive=0};
 window.addEventListener('blur',()=>{if(run)stop()});
 if('IntersectionObserver' in window)new IntersectionObserver(entries=>{if(!entries[0].isIntersecting&&run)stop()}).observe(road);
 draw();road.classList.add('ready');
+})();
+
+// Keep examples in the document on larger screens and without scripting.
+(() => {
+ const small = matchMedia('(max-width:640px)');
+ const examples = [['.home .sample','View the API response'],['.home .route','See the approval steps'],['.home .ai .lab','Try the job simulator']];
+ for(const [selector,label] of examples){
+  const example=document.querySelector(selector);
+  if(!example)continue;
+  const details=document.createElement('details'), summary=document.createElement('summary');
+  details.className='example'; summary.textContent=label; details.append(summary);
+  function adapt(){
+   if(small.matches && !details.isConnected){example.replaceWith(details);details.append(example)}
+   else if(!small.matches && details.isConnected)details.replaceWith(example);
+  }
+  adapt();small.addEventListener('change',adapt);
+ }
 })();
